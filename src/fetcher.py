@@ -20,5 +20,5 @@ def parse_job(job: dict) -> dict:
         "salary":   job.get("salary", "Not specified"),
         "location": job.get("candidate_required_location", "Worldwide"),
         "url":      job.get("url", ""),
-        "date":     job.get("publication_date", "")[:10],
+        "date":     (job.get("publication_date") or "")[:10],
     }
